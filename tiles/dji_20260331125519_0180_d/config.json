@@ -8,5 +8,6 @@
   "platform": "aerial",
   "alt_checked": true,
   "alt": 292.77,
-  "rel_alt": 116.1
+  "rel_alt": 116.1,
+  "assets_base": "https://pub-f83252282dea4a2a827efeea248a20ba.r2.dev/wria13_UpperDeschutes/tiles/dji_20260331125519_0180_d/"
 }

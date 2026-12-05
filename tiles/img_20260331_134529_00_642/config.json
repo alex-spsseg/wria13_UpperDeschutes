@@ -78,5 +78,6 @@
   "heading_offset": 330.0,
   "overlays": [],
   "alt_checked": true,
-  "alt": 206.6
+  "alt": 206.6,
+  "assets_base": "https://pub-f83252282dea4a2a827efeea248a20ba.r2.dev/wria13_UpperDeschutes/tiles/img_20260331_134529_00_642/"
 }
