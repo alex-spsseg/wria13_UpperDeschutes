@@ -794,11 +794,12 @@
       "popup": false
     },
     {
-      "label": "LiDAR Hillshade (2024-2025)",
-      "url": "https://tiles.arcgis.com/tiles/buuvDFFARQiOEbVZ/arcgis/rest/services/UpperDeschutes_ShadedRelief_image2/MapServer/tile/{z}/{y}/{x}",
-      "opacity": 0.8,
+      "label": "LiDAR Hillshade (2024-25)",
+      "url": "https://pub-353f11c65ad24593965c8c21cad10455.r2.dev/rasters/hillshade_upperdeschutesphase1_dtm_2024lidar/{z}/{x}/{y}.webp",
+      "opacity": 1.0,
       "default_on": false,
-      "type": "tile"
+      "type": "tile",
+      "max_zoom": 19
     },
     {
       "label": "Ortho (3/31/2026)",
